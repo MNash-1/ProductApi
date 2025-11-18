@@ -154,7 +154,7 @@ http://localhost:3000
 Replace with your actual GitHub repo URL:
 
 ```
-https://github.com/YOUR-USERNAME/product-catalog-api
+https://github.com/MNash-1/ProductApi.git
 ```
 
 ---
